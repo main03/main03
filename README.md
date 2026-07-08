@@ -277,12 +277,6 @@ I'm always open to contributing to meaningful open-source projects and collabora
   </table>
 </div>
 
-### 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=main03&theme=tokyo-night&bg_color=0D1117&color=6C63FF&line=6C63FF&point=FFFFFF&hide_border=true&area=true&area_color=6C63FF" alt="Contribution Graph" width="98%" />
-</div>
-
 ---
 
 ## 🤝 Let's Connect!
