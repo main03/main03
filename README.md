@@ -2,7 +2,7 @@
 <h3 align="center">🚀 Full Stack AI Engineer | Building Scalable, AI-Powered Products</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=500&color=6C63FF&center=true&vCenter=true&width=600&lines=Full+Stack+AI+Engineer;4%2B+Years+of+Experience;Turning+Complexity+into+Simplicity;Solving+Problems+at+Scale;Shipping+SaaS+for+Global+Clients" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=500&color=6C63FF&center=true&vCenter=true&width=600&lines=Full+Stack+AI+Engineer;4.5%2B+Years+of+Experience;Turning+Complexity+into+Simplicity;Solving+Problems+at+Scale;Shipping+SaaS+for+Global+Clients" alt="Typing SVG" />
 </p>
 
 <p align="center">
