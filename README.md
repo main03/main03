@@ -129,8 +129,6 @@ I'm always open to contributing to meaningful open-source projects and collabora
 
 ---
 
-## 🛠️ Tech Stack
-
 ### 🤖 AI Tools
 <p align="left">
   <img src="https://img.shields.io/badge/Cursor%20AI-000000?style=for-the-badge" />
