@@ -1,76 +1,251 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 470" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" role="img" aria-label="Sheharyar Khalid, Full Stack AI Engineer">
-<defs>
-<radialGradient id="g"><stop stop-color="#1c7dff" stop-opacity=".55"/><stop offset="1" stop-color="#1c7dff" stop-opacity="0"/></radialGradient>
-<linearGradient id="n" x1="0" x2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#bfeeff"/><stop offset="1" stop-color="#35d6ff"/></linearGradient>
-<linearGradient id="k" x1="1" x2="0"><stop stop-color="#e2ab84"/><stop offset="1" stop-color="#a5694a"/></linearGradient>
-<linearGradient id="r" x1="0" x2="1"><stop stop-color="#8fa6c4"/><stop offset="1" stop-color="#26364f"/></linearGradient>
-<filter id="b" x="-2" y="-2" width="5" height="5"><feGaussianBlur stdDeviation="5"/></filter>
-<path id="h" d="M0-115C52-115 86-78 82-20C80 25 64 62 40 90C28 104 14 112 0 112Z"/>
-<clipPath id="c"><use href="#h"/></clipPath><clipPath id="d"><use href="#h" transform="scale(-1 1)"/></clipPath>
-</defs>
-<style>
-.f{fill:none;stroke:#35d6ff}
-.p{stroke-dasharray:14 200;animation:p 2.4s linear infinite}
-.e{animation:e 1.8s ease-in-out infinite}.w{transform-box:fill-box;transform-origin:center;animation:w 2.6s ease-out infinite}
-.s{animation:s 3.6s ease-in-out infinite}.v{transform-box:fill-box;transform-origin:bottom;animation:v 1.6s ease-in-out infinite}
-.t{transform:scaleX(.1875);animation:t 6s ease-in-out infinite}.o{animation:o 4.5s ease-in-out infinite}
-.l{transform-box:fill-box;transform-origin:center;animation:l 5s infinite}
-@keyframes p{from{stroke-dashoffset:214}to{stroke-dashoffset:0}}
-@keyframes e{50%{opacity:.45}}
-@keyframes w{from{transform:scale(.4);opacity:.9}to{transform:scale(2.6);opacity:0}}
-@keyframes s{0%,100%{transform:translateY(-112px)}50%{transform:translateY(108px)}}
-@keyframes v{50%{transform:scaleY(.4)}}
-@keyframes t{0%,15%{transform:scaleX(1)}50%,90%{transform:scaleX(.1875)}100%{transform:scaleX(1)}}
-@keyframes o{50%{transform:translateY(-5px)}}
-@keyframes l{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<rect width="850" height="470" rx="18" fill="#060b18"/>
-<circle cx="560" cy="165" r="230" fill="url(#g)"/>
-<text x="38" y="106" font-size="62" font-weight="800" fill="url(#n)">Sheharyar</text>
-<text x="38" y="168" font-size="62" font-weight="800" fill="url(#n)">Khalid</text>
-<text x="40" y="208" font-size="24" font-weight="600" fill="#35d6ff">Full Stack AI Engineer</text>
-<text font-size="19" fill="#b9c6da"><tspan x="40" y="246">I take AI from a demo</tspan><tspan x="40" y="272">to a product people use.</tspan></text>
-<path class="f" d="M600 112H662L690 50H716" stroke-width="2" opacity=".3"/><path class="f p" d="M600 112H662L690 50H716" stroke-width="3.5" stroke-linecap="round" style="animation-delay:-0.00s"/>
-<rect x="716" y="31" width="112" height="38" rx="9" fill="#0d1a30" stroke="#35d6ff" stroke-opacity=".55" stroke-width="1.5"/><text x="772" y="56" font-size="18" font-weight="600" fill="#fff" text-anchor="middle">AI agents</text>
-<path class="f" d="M600 140H668L690 112H716" stroke-width="2" opacity=".3"/><path class="f p" d="M600 140H668L690 112H716" stroke-width="3.5" stroke-linecap="round" style="animation-delay:-0.55s"/>
-<rect x="716" y="93" width="112" height="38" rx="9" fill="#0d1a30" stroke="#35d6ff" stroke-opacity=".55" stroke-width="1.5"/><text x="772" y="118" font-size="18" font-weight="600" fill="#fff" text-anchor="middle">Claude</text>
-<path class="f" d="M600 172H674L690 174H716" stroke-width="2" opacity=".3"/><path class="f p" d="M600 172H674L690 174H716" stroke-width="3.5" stroke-linecap="round" style="animation-delay:-1.10s"/>
-<rect x="716" y="155" width="112" height="38" rx="9" fill="#0d1a30" stroke="#35d6ff" stroke-opacity=".55" stroke-width="1.5"/><text x="772" y="180" font-size="18" font-weight="600" fill="#fff" text-anchor="middle">Codex</text>
-<path class="f" d="M600 204H680L690 236H716" stroke-width="2" opacity=".3"/><path class="f p" d="M600 204H680L690 236H716" stroke-width="3.5" stroke-linecap="round" style="animation-delay:-1.65s"/>
-<rect x="716" y="217" width="112" height="38" rx="9" fill="#0d1a30" stroke="#35d6ff" stroke-opacity=".55" stroke-width="1.5"/><text x="772" y="242" font-size="18" font-weight="600" fill="#fff" text-anchor="middle">MCP</text>
-<g class="o"><g transform="translate(545 160)">
-<path d="M-38 80V132L-50 146H0V80Z" fill="#8d5a40"/><path d="M-50 134Q-80 140-96 150H0V140Z" fill="#141b2b"/>
-<path d="M38 80V132Q70 140 96 150H0V80Z" fill="#17243a"/><path class="f" d="M12 104V148M22 100V148M32 92V140" stroke-width="3"/>
-<ellipse cx="-83" cy="-4" rx="9" ry="19" fill="#a5694a"/><rect x="78" y="-22" width="12" height="38" rx="4" fill="#31445f"/><circle class="e" cx="84" cy="-3" r="3" fill="#35d6ff"/>
-<use href="#h" transform="scale(-1 1)" fill="url(#k)"/>
-<g clip-path="url(#d)"><path d="M0-120H-95V-10H-78C-76-40-70-56-58-66C-40-60-18-74 0-70Z" fill="#17110f"/><path d="M-90 10H-76C-72 42-52 50-30 48C-20 46-8 44 0 46V120H-90Z" fill="#17110f" opacity=".62"/></g>
-<path d="M-62-37Q-42-50-19-39" fill="none" stroke="#17110f" stroke-width="7" stroke-linecap="round"/>
-<g class="l"><path d="M-60-16Q-41-31-21-15Q-41-5-60-16Z" fill="#fff"/><circle cx="-40" cy="-17" r="7" fill="#2a1a12"/></g>
-<path d="M0 66H-22Q-12 58 0 61Z" fill="#8c4336"/><path d="M0 66H-22Q-12 76 0 75Z" fill="#a95647"/>
-<path d="M-9-12Q-12 14-17 24Q-12 32 0 32" fill="none" stroke="#7e4b34" stroke-width="3"/>
-<use href="#h" fill="url(#r)"/>
-<g clip-path="url(#c)" fill="none" stroke="#0a1322" stroke-width="3"><path d="M0-62H34L50-82L90-74M34-62L24-34M0 38H20L34 22H90M34 22L46 78M0 86H44M56-112V-84"/><path d="M56 34L48 66M64 34L56 66M72 34L64 66"/></g>
-<path d="M4 63H26" stroke="#0a1322" stroke-width="10"/><path class="f e" d="M4 63H26" stroke-width="3" stroke-dasharray="3 3"/>
-<path d="M0-10L12 26L0 32Z" fill="#c4d3e6"/>
-<circle cx="42" cy="-17" r="20" fill="#0a1322"/><circle class="f" cx="42" cy="-17" r="15" stroke-width="2"/><circle class="e" cx="42" cy="-17" r="14" fill="#35d6ff" filter="url(#b)"/><circle cx="42" cy="-17" r="7" fill="#e9fbff"/><circle class="f w" cx="42" cy="-17" r="15" stroke-width="1.5"/>
-<g clip-path="url(#c)"><path class="f s" d="M0 0H90" stroke-width="3" opacity=".8"/></g>
-<path class="e" d="M0-115V112" stroke="#35d6ff" stroke-width="2.5"/>
-</g></g>
-<rect x="24" y="332" width="258" height="114" rx="13" fill="#0b1528" stroke="#1d3354" stroke-width="1.5"/>
-<rect x="296" y="332" width="258" height="114" rx="13" fill="#0b1528" stroke="#1d3354" stroke-width="1.5"/>
-<rect x="568" y="332" width="258" height="114" rx="13" fill="#0b1528" stroke="#1d3354" stroke-width="1.5"/>
-<text x="42" y="380" font-size="36" font-weight="800" fill="#fff">83.8M</text><text x="42" y="404" font-size="16" fill="#b9c6da">events a week</text>
-<rect class="v" x="186" y="388" width="8" height="22" rx="2" fill="#35d6ff" style="animation-delay:-0.00s"/>
-<rect class="v" x="198" y="374" width="8" height="36" rx="2" fill="#35d6ff" style="animation-delay:-0.27s"/>
-<rect class="v" x="210" y="382" width="8" height="28" rx="2" fill="#35d6ff" style="animation-delay:-0.54s"/>
-<rect class="v" x="222" y="362" width="8" height="48" rx="2" fill="#35d6ff" style="animation-delay:-0.81s"/>
-<rect class="v" x="234" y="370" width="8" height="40" rx="2" fill="#35d6ff" style="animation-delay:-1.08s"/>
-<rect class="v" x="246" y="350" width="8" height="60" rx="2" fill="#35d6ff" style="animation-delay:-1.35s"/>
-<rect class="v" x="258" y="358" width="8" height="52" rx="2" fill="#35d6ff" style="animation-delay:-1.62s"/>
-<text x="42" y="430" font-size="14" fill="#7f93b2">Usermaven pipeline</text>
-<text x="314" y="380" font-size="36" font-weight="800" fill="#fff">8h → 90m</text><text x="314" y="404" font-size="16" fill="#b9c6da">to make a video, with AI</text>
-<rect x="314" y="418" width="222" height="10" rx="5" fill="#1d3354"/><rect class="t" x="314" y="418" width="222" height="10" rx="5" fill="#35d6ff" style="transform-origin:314px 0"/>
-<text x="586" y="380" font-size="36" font-weight="800" fill="#fff">4.8+ years</text><text x="586" y="404" font-size="16" fill="#b9c6da">building SaaS</text>
-<text x="586" y="430" font-size="14" fill="#7f93b2">2 open source fixes merged</text>
-</svg>
+<h1 align="center">👋 Hi there, I'm Sheharyar Khalid</h1>
+<h3 align="center">🚀 Full Stack AI Engineer | Building Scalable, AI-Powered Products</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=500&color=6C63FF&center=true&vCenter=true&width=600&lines=Full+Stack+AI+Engineer;4.8%2B+Years+of+Experience;Turning+Complexity+into+Simplicity;Solving+Problems+at+Scale;Shipping+SaaS+for+Global+Clients" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/sheharyarkhalid">
+    <img src="https://img.shields.io/badge/-Connect%20on%20LinkedIn-0A66C2?style=flat&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sheharyarkhalid154@gmail.com">
+    <img src="https://img.shields.io/badge/-Email%20Me-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://code-with-sherry-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/-Portfolio-6C63FF?style=flat&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
+
+---
+
+## 💡 About Me
+
+I'm a **Full Stack AI Engineer** passionate about building products that solve real problems at scale. With **4.5+ years** of experience, I've contributed to real-time analytics platforms processing **83.8M weekly events** and built AI pipelines that cut video production time from **8 hours to 90 minutes**.
+
+I work across the **Full Stack**: designing and optimizing backend systems, crafting clean frontend experiences, and integrating AI workflows into production-ready products. I believe in writing **maintainable code**, solving the **right problems**, and understanding the *"why"* behind every decision.
+
+### 🎖️ Recognitions
+- 🏅 **Employee of the Quarter** - Tekrowe Digital, Q4 2024 (among 50+ employees)
+- 🎓 **Chancellor's Honour Award & Scholarship Holder** - SZABIST (Top 5%, 3.53 CGPA)
+- 👨‍💼 **2x Tech Ambassador** - Represented at NUST & SZABIST (200+ students, 50+ interviews)
+- 🌟 **Open Source Contributor** - Successfully contributed to Mantine DataTable with a stability fix that landed in v9.3.0
+- 📜 **Certified Developer** - Certified by Anthropic, HackerRank & Sololearn across AI, Node.js, React, JavaScript & Software Engineering
+
+---
+
+## 🌟 Open Source Contributions
+
+I believe in giving back to the community! Recently, I had the privilege of contributing to the **Mantine DataTable** repository:
+
+> 🚀 **PR Merged**: Added proper validation layers to handle corrupted persisted column state from localStorage, preventing app crashes and improving stability for thousands of developers using the library.
+
+### 📦 Contribution Details
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="https://img.shields.io/badge/📌%20Issue-818-6C63FF?style=for-the-badge" />
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/✅%20Status-Merged-00C853?style=for-the-badge" />
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/📦%20Version-v9.3.0-FF6B00?style=for-the-badge" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+**🎉 The fix has been officially merged and released!**
+
+> *"Thanks again for raising and fixing, @main03. Landed in v9.3.0."* 
+> — **icflorescu** (Repository Owner)
+
+[🔗 View Issue & PR Details](https://github.com/icflorescu/mantine-datatable/issues/818)
+
+I'm always open to contributing to meaningful open-source projects and collaborating with the community.
+
+---
+
+## 📜 Certifications
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/Anthropic-6C63FF?style=for-the-badge&logo=anthropic&logoColor=white" />
+        <br><strong>Introduction to Model Context Protocol (MCP)</strong>
+        <br><sub>Apr 2026</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/Anthropic-6C63FF?style=for-the-badge&logo=anthropic&logoColor=white" />
+        <br><strong>Claude Code in Action</strong>
+        <br><sub>Mar 2026</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+        <br><strong>Certified Node.js Developer</strong>
+        <br><sub>Dec 2025</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+        <br><strong>Frontend Developer (React)</strong>
+        <br><sub>Oct 2025</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+        <br><strong>Certified JavaScript Developer</strong>
+        <br><sub>Jun 2025</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+        <br><strong>Certified Software Engineer</strong>
+        <br><sub>Jun 2025</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/Sololearn-00BFFF?style=for-the-badge&logo=sololearn&logoColor=white" />
+        <br><strong>CSS Certification</strong>
+        <br><sub>Aug 2020</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/Sololearn-00BFFF?style=for-the-badge&logo=sololearn&logoColor=white" />
+        <br><strong>HTML Certification</strong>
+        <br><sub>Jul 2020</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/Sololearn-00BFFF?style=for-the-badge&logo=sololearn&logoColor=white" />
+        <br><strong>C++ Certification</strong>
+        <br><sub>Jul 2020</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+### 🤖 AI Tools
+<p align="left">
+  <img src="https://img.shields.io/badge/Cursor%20AI-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Windsurf-007AFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Claude%20Opus%204.8-9F37B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Claude%20Sonnet-7A4F9E?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini%203.5%20Flash-FFCD00?style=for-the-badge&logo=google&logoColor=black" />
+  <img src="https://img.shields.io/badge/GPT%20Codex%205.5-412991?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
+
+### 💻 Languages
+<p align="left">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+</p>
+
+### 🎨 Frontend
+<p align="left">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mantine-339AF0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
+</p>
+
+### ⚙️ Backend
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
+</p>
+
+### 🗄️ Databases
+<p align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+</p>
+
+### ☁️ Cloud & DevOps
+<p align="left">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+### 🔄 Message Queue & Monitoring
+<p align="left">
+  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" />
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flower-FF6600?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" />
+</p>
+
+### 🧪 Testing
+<p align="left">
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+</p>
+
+### 🛠️ Tools & Platforms
+<p align="left">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" />
+</p>
+
+
+## 🤝 Let's Connect!
+
+I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
+
+<div align="center">
+  <a href="https://linkedin.com/in/sheharyarkhalid">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:sheharyarkhalid154@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/main03">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://code-with-sherry-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://img.shields.io/badge/💡%20Building%20the%20Future%20with%20AI-6C63FF?style=for-the-badge" />
+</div>
+
+<div align="center">
+  <i>"Great software should work at scale without sacrificing simplicity."</i>
+</div>
+
+---
+
+<div align="center">
+  ❤️ From <a href="https://github.com/main03">Sheharyar Khalid</a>
+</div>
