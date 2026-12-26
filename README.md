@@ -1,251 +1,69 @@
-<h1 align="center">👋 Hi there, I'm Sheharyar Khalid</h1>
-<h3 align="center">🚀 Full Stack AI Engineer | Building Scalable, AI-Powered Products</h3>
+# Sheharyar Khalid
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=500&color=6C63FF&center=true&vCenter=true&width=600&lines=Full+Stack+AI+Engineer;4.5%2B+Years+of+Experience;Turning+Complexity+into+Simplicity;Solving+Problems+at+Scale;Shipping+SaaS+for+Global+Clients" alt="Typing SVG" />
-</p>
+Full Stack AI Engineer with 4.8+ years of experience, mostly building SaaS products for clients around the world.
 
-<p align="center">
-  <a href="https://linkedin.com/in/sheharyarkhalid">
-    <img src="https://img.shields.io/badge/-Connect%20on%20LinkedIn-0A66C2?style=flat&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="mailto:sheharyarkhalid154@gmail.com">
-    <img src="https://img.shields.io/badge/-Email%20Me-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://code-with-sherry-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/-Portfolio-6C63FF?style=flat&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-</p>
+[LinkedIn](https://linkedin.com/in/sheharyarkhalid) · [Portfolio](https://code-with-sherry-portfolio.vercel.app/) · [Email](mailto:sheharyarkhalid154@gmail.com)
 
----
+I work on the backend, the frontend, and the AI workflows that connect to them. Two things I've worked on:
 
-## 💡 About Me
+- Real-time analytics platforms that process 83.8M events a week
+- AI pipelines that cut video production time from 8 hours to 90 minutes
 
-I'm a **Full Stack AI Engineer** passionate about building products that solve real problems at scale. With **4.5+ years** of experience, I've contributed to real-time analytics platforms processing **83.8M weekly events** and built AI pipelines that cut video production time from **8 hours to 90 minutes**.
+I like to know why something is being built before I start on it. I also try to keep code simple enough that the next person can maintain it, even when it has to run at scale.
 
-I work across the **Full Stack**: designing and optimizing backend systems, crafting clean frontend experiences, and integrating AI workflows into production-ready products. I believe in writing **maintainable code**, solving the **right problems**, and understanding the *"why"* behind every decision.
+## Open source
 
-### 🎖️ Recognitions
-- 🏅 **Employee of the Quarter** - Tekrowe Digital, Q4 2024 (among 50+ employees)
-- 🎓 **Chancellor's Honour Award & Scholarship Holder** - SZABIST (Top 5%, 3.53 CGPA)
-- 👨‍💼 **2x Tech Ambassador** - Represented at NUST & SZABIST (200+ students, 50+ interviews)
-- 🌟 **Open Source Contributor** - Successfully contributed to Mantine DataTable with a stability fix that landed in v9.3.0
-- 📜 **Certified Developer** - Certified by Anthropic, HackerRank & Sololearn across AI, Node.js, React, JavaScript & Software Engineering
+### [Helpin](https://github.com/helpin-ai/helpin): fixed a CRM endpoint that failed on every request
 
----
+[PR #733](https://github.com/helpin-ai/helpin/pull/733) · Go, PostgreSQL · merged October 2026
 
-## 🌟 Open Source Contributions
+`GET /crm/signals/outcomes` always returned a 500. The query used the Postgres `?` operator to check for a JSON key, but GORM reads every `?` as a bind placeholder, so the SQL it sent was invalid. The settings page loads eight reports together, so this one failure left the whole CRM Autonomy section blank.
 
-I believe in giving back to the community! Recently, I had the privilege of contributing to the **Mantine DataTable** repository:
+I replaced the operator with `jsonb_exists()`, which does the same check without confusing GORM, and added a Postgres integration test that fails without the fix.
 
-> 🚀 **PR Merged**: Added proper validation layers to handle corrupted persisted column state from localStorage, preventing app crashes and improving stability for thousands of developers using the library.
+### [Mantine DataTable](https://github.com/icflorescu/mantine-datatable): stopped crashes caused by corrupted saved state
 
-### 📦 Contribution Details
+[Issue #818](https://github.com/icflorescu/mantine-datatable/issues/818) · TypeScript, React · released in v9.3.0
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://img.shields.io/badge/📌%20Issue-818-6C63FF?style=for-the-badge" />
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/✅%20Status-Merged-00C853?style=for-the-badge" />
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/📦%20Version-v9.3.0-FF6B00?style=for-the-badge" />
-      </td>
-    </tr>
-  </table>
-</div>
+The table saves its column state in localStorage. If that data was corrupted, the app using the table could crash. I reported the issue and added validation so that bad data is handled safely.
 
-**🎉 The fix has been officially merged and released!**
+> "Thanks again for raising and fixing, @main03. Landed in v9.3.0."
+> — icflorescu, repository owner
 
-> *"Thanks again for raising and fixing, @main03. Landed in v9.3.0."* 
-> — **icflorescu** (Repository Owner)
+## Tech I use
 
-[🔗 View Issue & PR Details](https://github.com/icflorescu/mantine-datatable/issues/818)
+| Area | Tools |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Python, C++ |
+| Frontend | React, Next.js, Redux, Tailwind CSS, Mantine, Material UI, Bootstrap, HTML5, CSS3, SCSS |
+| Backend | Node.js, Express.js, NestJS, FastAPI, Spring Boot, GraphQL |
+| Databases | PostgreSQL, MongoDB, MySQL, ClickHouse, Firebase |
+| Cloud and DevOps | Docker, AWS, Vercel, Netlify, Linux, Git |
+| Queues and monitoring | RabbitMQ, Celery, Flower, Sentry |
+| Testing | Jest, Cypress, Playwright |
+| AI tools | Cursor, Windsurf, Claude Opus 4.8, Claude Sonnet, Gemini 3.5 Flash, GPT Codex 5.5 |
+| Other tools | Postman, Swagger, Figma, Jira, Trello |
 
-I'm always open to contributing to meaningful open-source projects and collaborating with the community.
+## Recognition
 
----
+- **Employee of the Quarter**, Tekrowe Digital, Q4 2024 (50+ employees)
+- **Chancellor's Honour Award and scholarship**, SZABIST (top 5%, 3.53 CGPA)
+- **Tech Ambassador, twice**, at NUST and SZABIST (200+ students, 50+ interviews)
 
-## 📜 Certifications
+## Certifications
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/Anthropic-6C63FF?style=for-the-badge&logo=anthropic&logoColor=white" />
-        <br><strong>Introduction to Model Context Protocol (MCP)</strong>
-        <br><sub>Apr 2026</sub>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/Anthropic-6C63FF?style=for-the-badge&logo=anthropic&logoColor=white" />
-        <br><strong>Claude Code in Action</strong>
-        <br><sub>Mar 2026</sub>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-        <br><strong>Certified Node.js Developer</strong>
-        <br><sub>Dec 2025</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-        <br><strong>Frontend Developer (React)</strong>
-        <br><sub>Oct 2025</sub>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-        <br><strong>Certified JavaScript Developer</strong>
-        <br><sub>Jun 2025</sub>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-        <br><strong>Certified Software Engineer</strong>
-        <br><sub>Jun 2025</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/Sololearn-00BFFF?style=for-the-badge&logo=sololearn&logoColor=white" />
-        <br><strong>CSS Certification</strong>
-        <br><sub>Aug 2020</sub>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/Sololearn-00BFFF?style=for-the-badge&logo=sololearn&logoColor=white" />
-        <br><strong>HTML Certification</strong>
-        <br><sub>Jul 2020</sub>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/Sololearn-00BFFF?style=for-the-badge&logo=sololearn&logoColor=white" />
-        <br><strong>C++ Certification</strong>
-        <br><sub>Jul 2020</sub>
-      </td>
-    </tr>
-  </table>
-</div>
+| Certificate | Issuer | Date |
+| --- | --- | --- |
+| Introduction to Model Context Protocol (MCP) | Anthropic | Apr 2026 |
+| Claude Code in Action | Anthropic | Mar 2026 |
+| Certified Node.js Developer | HackerRank | Dec 2025 |
+| Frontend Developer (React) | HackerRank | Oct 2025 |
+| Certified JavaScript Developer | HackerRank | Jun 2025 |
+| Certified Software Engineer | HackerRank | Jun 2025 |
+| CSS | Sololearn | Aug 2020 |
+| HTML | Sololearn | Jul 2020 |
+| C++ | Sololearn | Jul 2020 |
 
----
+## Contact
 
-### 🤖 AI Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Cursor%20AI-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Windsurf-007AFF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Claude%20Opus%204.8-9F37B2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Claude%20Sonnet-7A4F9E?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini%203.5%20Flash-FFCD00?style=for-the-badge&logo=google&logoColor=black" />
-  <img src="https://img.shields.io/badge/GPT%20Codex%205.5-412991?style=for-the-badge&logo=openai&logoColor=white" />
-</p>
-
-### 💻 Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-</p>
-
-### 🎨 Frontend
-<p align="left">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mantine-339AF0?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
-</p>
-
-### ⚙️ Backend
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
-</p>
-
-### 🗄️ Databases
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-</p>
-
-### ☁️ Cloud & DevOps
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
-### 🔄 Message Queue & Monitoring
-<p align="left">
-  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flower-FF6600?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" />
-</p>
-
-### 🧪 Testing
-<p align="left">
-  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
-</p>
-
-### 🛠️ Tools & Platforms
-<p align="left">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" />
-</p>
-
-
-## 🤝 Let's Connect!
-
-I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
-
-<div align="center">
-  <a href="https://linkedin.com/in/sheharyarkhalid">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:sheharyarkhalid154@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/main03">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://code-with-sherry-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</div>
-
----
-
-<div align="center">
-  <img src="https://img.shields.io/badge/💡%20Building%20the%20Future%20with%20AI-6C63FF?style=for-the-badge" />
-</div>
-
-<div align="center">
-  <i>"Great software should work at scale without sacrificing simplicity."</i>
-</div>
-
----
-
-<div align="center">
-  ❤️ From <a href="https://github.com/main03">Sheharyar Khalid</a>
-</div>
+If you have a project, an idea, or an open source issue you'd like help with, email me at [sheharyarkhalid154@gmail.com](mailto:sheharyarkhalid154@gmail.com) or message me on [LinkedIn](https://linkedin.com/in/sheharyarkhalid).
